@@ -1,0 +1,2 @@
+# DeepAI Code Snippet
+A [project](https://livecodes.io/?x=https://github.com/tom506686-pixel/shopping/tree/gh-pages/src) created by [tom506686-pixel](https://github.com/tom506686-pixel) on [LiveCodes](https://livecodes.io).
