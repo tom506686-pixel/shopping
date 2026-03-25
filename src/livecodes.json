@@ -1,0 +1,32 @@
+{
+  "title": "DeepAI Code Snippet",
+  "description": "",
+  "head": "<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />",
+  "htmlAttrs": "lang=\"en\" class=\"\"",
+  "tags": [],
+  "activeEditor": "markup",
+  "markup": {
+    "language": "html",
+    "content": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n<title>My Simple E-commerce</title>\n<style>\n  body { font-family: Arial, sans-serif; margin: 0; padding: 0; }\n  header, footer { background-color: #333; color: #fff; padding: 10px; text-align: center; }\n  .products { display: flex; flex-wrap: wrap; gap: 20px; padding: 20px; }\n  .product { border: 1px solid #ccc; padding: 10px; width: 200pxထုတ်ကုန်  ပုံ\n  ​ ​ { width: 100%; } \n  ခလုတ်  {  နောက်ခံအရောင်: #28a745; color: #fff; padding: 5px 10px; border: none; cursor: pointer; }\n</style>\n</head>\n<body>\n\n<header>\n  <h1>My Simple E-commerce</h1>\n</header>\n\n<div class=\"products\" id=\"product-list\">\n  <!--  ထုတ်ကုန်  များသည် be dynamically inserted here -->\n</div>\n\n<script>\n  const products = [\n    { id: 1, name: \"Product 1\", price: 20, image: \"https://via.placeholder.com/200\" },\n    { id: 2, name: \"Product 2\", price: 30, image: \"https://via.placeholder.com/200\" },\n    { id: 3, name: \"Product 3\", price: 40, image: \"https://via.placeholder.com/200\" },\n  ];\n\n  const productList = document.getElementById('product-list');\n\n  products.forEach(product => {\n    const productDiv = document.createElement('div');\n    productDiv.className = 'product';\n    productDiv.innerHTML = `\n      <img src=\"${product.image}\" alt=\"${product.name}\" />\n      <h3>${product.name}</h3>\n      <p>Price: $${product.price}</p>\n      <button onclick=\"addToCart(${product.id})\">Add to Cart</button>\n    `;\n    productList.appendChild(productDiv);\n  });\n\n  const cart = [];\n\n  function addToCart(productId) {\n    const product = products.find(p => p.id === productId);\n    cart.push(product);\n    alert(`${product.name} added to cart!`);\n  }\n</script>\n\n<footer>\n  <p>&copy; 2024 My E-commerce Platform</p>\n</footer>\n\n</body>\n</html>"
+  },
+  "style": {
+    "language": "css",
+    "content": ""
+  },
+  "script": {
+    "language": "javascript",
+    "content": ""
+  },
+  "stylesheets": [],
+  "scripts": [],
+  "cssPreset": "",
+  "processors": [],
+  "customSettings": {},
+  "imports": {},
+  "types": {},
+  "tests": {
+    "language": "typescript",
+    "content": ""
+  },
+  "version": "48"
+}
